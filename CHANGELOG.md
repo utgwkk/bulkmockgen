@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [v0.4.9](https://github.com/utgwkk/bulkmockgen/compare/v0.4.8...v0.4.9) - 2026-12-01
+
+- Add toolchain directive to go.mod by @utgwkk in https://github.com/utgwkk/bulkmockgen/pull/90
+- build(deps): bump github.com/gkampitakis/go-snaps from 0.5.25 to 0.5.26 by @dependabot[bot] in https://github.com/utgwkk/bulkmockgen/pull/89
+
 ## [v0.4.8](https://github.com/utgwkk/bulkmockgen/compare/v0.4.7...v0.4.8) - 2026-11-24
 
 - build(deps): bump github.com/gkampitakis/go-snaps from 0.5.23 to 0.5.24 by @dependabot[bot] in https://github.com/utgwkk/bulkmockgen/pull/84
