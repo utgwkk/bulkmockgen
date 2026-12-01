@@ -6,7 +6,7 @@ toolchain go1.26.11
 
 require (
 	github.com/gertd/go-pluralize v0.2.1
-	github.com/gkampitakis/go-snaps v0.5.25
+	github.com/gkampitakis/go-snaps v0.5.26
 	github.com/stoewer/go-strcase v1.4.0
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/mock v0.6.0
