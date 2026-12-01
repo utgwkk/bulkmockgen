@@ -2,6 +2,8 @@ module github.com/utgwkk/bulkmockgen
 
 go 1.26.0
 
+toolchain go1.26.11
+
 require (
 	github.com/gertd/go-pluralize v0.2.1
 	github.com/gkampitakis/go-snaps v0.5.25
