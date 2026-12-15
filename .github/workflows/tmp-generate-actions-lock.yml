@@ -1,0 +1,27 @@
+# Temporary workflow: regenerates .github/workflows/actions.lock with gh actions-lock
+# and exposes the result as annotations. Will be removed after use.
+name: tmp-generate-actions-lock
+on:
+  push:
+    branches:
+      - claude/hopeful-cannon-i63im1
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Generate lockfile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh extension install github/gh-actions-lock --pin v0.5.1
+          gh actions-lock .github/workflows/ci.yml .github/workflows/tagpr.yml
+          git add -A
+          git diff --cached --stat
+          git diff --cached -- . ':!.github/workflows/tmp-generate-actions-lock.yml' | gzip -9 | base64 -w0 > /tmp/patch.b64
+          split -b 3000 -d /tmp/patch.b64 /tmp/chunk.
+          for f in /tmp/chunk.*; do echo "::notice title=patch-${f##*.}::$(cat "$f")"; done
