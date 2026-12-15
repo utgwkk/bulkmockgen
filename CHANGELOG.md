@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [v0.4.10](https://github.com/utgwkk/bulkmockgen/compare/v0.4.9...v0.4.10) - 2026-12-15
+
+- build(deps): bump golang.org/x/tools from 0.53.0 to 0.54.0 by @dependabot[bot] in https://github.com/utgwkk/bulkmockgen/pull/92
+- chore: update GitHub Actions workflow to use app token by @utgwkk in https://github.com/utgwkk/bulkmockgen/pull/94
+- Lock GitHub Actions dependencies with actions.lock by @utgwkk in https://github.com/utgwkk/bulkmockgen/pull/95
+- Use app token for tagpr workflow instead of default GITHUB_TOKEN by @utgwkk in https://github.com/utgwkk/bulkmockgen/pull/96
+
 ## [v0.4.9](https://github.com/utgwkk/bulkmockgen/compare/v0.4.8...v0.4.9) - 2026-12-01
 
 - Add toolchain directive to go.mod by @utgwkk in https://github.com/utgwkk/bulkmockgen/pull/90
