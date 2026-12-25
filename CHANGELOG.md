@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## [v0.4.11](https://github.com/utgwkk/bulkmockgen/compare/v0.4.10...v0.4.11) - 2026-12-25
+
+- build(deps): bump Songmu/tagpr from 1.22.0 to 1.22.1 by @dependabot[bot] in https://github.com/utgwkk/bulkmockgen/pull/97
+- build(deps): bump actions/create-github-app-token from 3.4.0 to 3.5.0 by @dependabot[bot] in https://github.com/utgwkk/bulkmockgen/pull/98
+
 ## [v0.4.10](https://github.com/utgwkk/bulkmockgen/compare/v0.4.9...v0.4.10) - 2026-12-15
 
 - build(deps): bump golang.org/x/tools from 0.53.0 to 0.54.0 by @dependabot[bot] in https://github.com/utgwkk/bulkmockgen/pull/92
